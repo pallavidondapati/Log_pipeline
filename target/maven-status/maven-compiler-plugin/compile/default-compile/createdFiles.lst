@@ -1,0 +1,14 @@
+com\pallavi\logpipeline\model\ProcessingResult$ProcessingResultBuilder.class
+com\pallavi\logpipeline\service\KafkaProducerService.class
+com\pallavi\logpipeline\model\LogEntry.class
+com\pallavi\logpipeline\LogPipelineApplication.class
+com\pallavi\logpipeline\repository\ProcessingResultRepository.class
+com\pallavi\logpipeline\model\ProcessingResult.class
+com\pallavi\logpipeline\config\PipelineConfig.class
+com\pallavi\logpipeline\service\CacheService.class
+com\pallavi\logpipeline\service\KafkaConsumerService.class
+com\pallavi\logpipeline\controller\LogController.class
+com\pallavi\logpipeline\service\LogProcessorService.class
+com\pallavi\logpipeline\service\S3Service.class
+com\pallavi\logpipeline\model\LogEntry$LogEntryBuilder.class
+com\pallavi\logpipeline\repository\LogRepository.class

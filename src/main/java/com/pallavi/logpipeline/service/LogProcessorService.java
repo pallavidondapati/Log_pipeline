@@ -33,7 +33,7 @@ public class LogProcessorService {
     private final ObjectMapper objectMapper;
 
     @Qualifier("logProcessorExecutor")
-    private final Executor executor;
+    private final java.util.concurrent.ExecutorService executor;
 
     // Shared mutable state protected by ReentrantLock
     private final Map<String, AtomicInteger> errorCodeFrequency = new ConcurrentHashMap<>();
@@ -162,3 +162,4 @@ public class LogProcessorService {
         }
     }
 }
+
